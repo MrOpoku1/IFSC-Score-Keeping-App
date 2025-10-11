@@ -1,1 +1,2 @@
 # IFSC-Score-Keeping-App
+This is a score keeping app intended for climbing competitions, specifically bouldering. The score on the bottom represents player 1, and the one on the top represents player 2. Each zone is +5, each top is +15 score, representing the top of the boulder. And each attempt is -.1 score trom the respective players score. The reset button on on each side reaets all elements to 0, and the number of attempts back to 1.
